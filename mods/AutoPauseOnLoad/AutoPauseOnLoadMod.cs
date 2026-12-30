@@ -14,6 +14,7 @@ public sealed class AutoPauseOnLoadMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         if (OriginalFolder.Find(context) is { } original) context.AddTranslations("auto_pause_on_load", original);
 
         context.AddSettings(Settings);

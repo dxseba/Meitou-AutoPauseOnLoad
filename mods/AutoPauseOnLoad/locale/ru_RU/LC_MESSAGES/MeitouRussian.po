@@ -1,0 +1,70 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Enable all Auto-Pause-on-Load behavior"
+msgstr "Включите все автоматические паузы на загрузке"
+
+msgid "Pause debounce (ms)"
+msgstr "Интервал между паузами (мс)"
+
+msgid "Minimum interval between automatic pause events"
+msgstr "Минимальный интервал между событиями автоматической паузы"
+
+msgid "Debug logging"
+msgstr "Отладочный журнал"
+
+msgid "Emit verbose transition logs for load and UI pause flows"
+msgstr "Emit verbose transition logs for load and UI pause flows (недоступная ссылка — история)."
+
+msgid "Pause on trade"
+msgstr "Приостанавливать игру при торговле"
+
+msgid "Pause the game when trade UI opens"
+msgstr "Приостановите игру, когда откроется торговый интерфейс"
+
+msgid "Resume after trade"
+msgstr "Возобновление после торговли"
+
+msgid "Resume when trade UI closes if this mod paused the game"
+msgstr "Резюме при закрытии торгового интерфейса, если этот мод приостановил игру"
+
+msgid "Pause on inventory open"
+msgstr "Пауза на инвентаризацию открыта"
+
+msgid "Pause the game when inventory opens"
+msgstr "Приостановите игру, когда откроется инвентарь"
+
+msgid "Resume after inventory close"
+msgstr "Резюме после закрытия инвентаризации"
+
+msgid "Resume when inventory closes if this mod paused the game"
+msgstr "Резюме при закрытии инвентаря, если этот мод приостановил игру"
+
+msgid "Pause when another squad is attacked"
+msgstr "Пауза, когда атакован другой отряд"
+
+msgid "Pause the game when a character of a squad that is not selected takes a hit (not just enemies nearby). For one squad - not more "
+msgstr "Приостановите игру, когда персонаж отряда, который не выбран, получает удар (а не только врагов поблизости). Для одного отряда - не больше "
+
+msgid "Attacked squad pause cooldown (s)"
+msgstr "Атакуемый отряд приостановил охлаждение (s)"
+
+msgid "paused=true source=inactive_squad_attacked"
+msgstr "pause=true source=inactive_squad_attacked (недоступная ссылка)"
+
+msgid "pause ownership passed to "
+msgstr "Собственность паузы перешла к "
+
+msgid "resumed=true source="
+msgstr "Обновлено = истинный источник"
+
+msgid "pause skipped (debounce)"
+msgstr "Пропущенная пауза (дебют)"
+
+msgid "paused=true source="
+msgstr "Реальный источник = True Source"
